@@ -1,0 +1,11 @@
+SKYROUTES PROFIT LAB – KEY INSIGHTS
+Dataset: AI-generated synthetic training data; 12,000 flight records; Jan 2024–Dec 2026.
+
+1. The dataset contains 12,000 simulated flights, generating total revenue of ₹1,776,461,095.29 and operating costs of ₹1,847,254,356.66.
+2. Overall simulated operating profit is ₹-70,793,261.37, with a profit margin of -3.99%.
+3. Weighted seat occupancy is 80.46% (total seats sold divided by total seats available).
+4. The highest total-profit route is CCU-DEL, with simulated profit of ₹2,287,177.28; the lowest average-profit route is BOM-JFK, averaging ₹-57,414.09 per flight.
+5. Domestic routes recorded ₹13,420,412.86 total profit across 7,286 flights; international routes recorded ₹-84,213,674.23 across 4,714 flights.
+6. 19 routes have negative average profit in this generated sample. Review aircraft mix, fare levels, occupancy and operating costs before making operational decisions.
+
+NOTE: These findings describe simulated data only and must not be represented as real airline performance.
